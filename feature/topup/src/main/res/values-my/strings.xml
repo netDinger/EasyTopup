@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topup_screen_title">ဖုန်းငွေဖြည့်</string>
+    <string name="topup_back">နောက်သို့</string>
+    <string name="topup_tab_topup">ဖုန်းငွေဖြည့်</string>
+    <string name="topup_tab_packages">ပက်ကေ့ချ်</string>
+    <string name="topup_kyat_suffix">ကျပ်</string>
+
+    <string name="topup_home_title">Easy Topup</string>
+    <string name="topup_home_welcome">ကြိုဆိုပါတယ်</string>
+    <string name="topup_home_user_fallback">အသုံးပြုသူ</string>
+    <string name="topup_home_balance_hidden">•••••• %1$s</string>
+    <string name="topup_home_hide_balance">လက်ကျန် ဖျောက်ရန်</string>
+    <string name="topup_home_show_balance">လက်ကျန် ပြရန်</string>
+    <string name="topup_home_cash_in">ငွေသွင်း</string>
+    <string name="topup_home_operators">အော်ပရေတာများ</string>
+    <string name="topup_home_cash_in_ok">OK</string>
+    <string name="topup_home_cash_in_limit">Wallet အများဆုံး လက်ကျန်သို့ ရောက်နေပါပြီ။ အများဆုံး %1$s ဖြစ်သည်။</string>
+    <string name="topup_home_cash_in_failed">ငွေသွင်းမရပါ။ ထပ်ကြိုးစားပါ။</string>
+
+    <string name="topup_offline_banner">အင်တာနက် မရှိပါ။ စက်တွင်း စာရင်းဖြင့် ဘေလ်ဖြည့်နိုင်သေးသည်။</string>
+    <string name="topup_phone_label">ဖုန်းနံပါတ်</string>
+    <string name="topup_phone_placeholder">xxxxxxxxx</string>
+    <string name="topup_phone_helper">09 နောက်ပိုင်း ဂဏန်းများကို ထည့်ပါ</string>
+    <string name="topup_phone_incomplete">ဆက်ထည့်ပါ…</string>
+    <string name="topup_phone_invalid">ဖုန်းနံပါတ် မမှန်ကန်ပါ</string>
+    <string name="topup_phone_unsupported">ဤအော်ပရေတာကို မပံ့ပိုးပါ</string>
+    <string name="topup_phone_prefix">09</string>
+    <string name="topup_clear_phone">နံပါတ် ရှင်းရန်</string>
+    <string name="topup_pick_contact">အဆက်အသွယ်မှ ရွေးရန်</string>
+
+    <string name="topup_enter_number_hint">ငွေပမာဏနှင့် ပက်ကေ့ချ်များ ကြည့်ရန် 09 ဖြင့်စသော မြန်မာဖုန်းနံပါတ် ထည့်ပါ။</string>
+    <string name="topup_unsupported_hint">ဤနံပါတ်၏ အော်ပရေတာကို မပံ့ပိုးပါ။</string>
+    <string name="topup_no_denominations">ဤအော်ပရေတာအတွက် သတ်မှတ်ငွေပမာဏ မရှိပါ။</string>
+    <string name="topup_no_packages">ဤအော်ပရေတာအတွက် ပက်ကေ့ချ် မရှိပါ။</string>
+
+    <string name="topup_catalog_error_title">စာရင်း မရရှိနိုင်ပါ</string>
+    <string name="topup_catalog_error_message">ငွေပမာဏနှင့် ပက်ကေ့ချ်များကို မရယူနိုင်ခဲ့ပါ။ ပြန်ကြိုးစားပါ။</string>
+    <string name="topup_retry">ပြန်ကြိုးစားမယ်</string>
+    <string name="topup_continue">ဆက်လုပ်မယ်</string>
+
+    <string name="topup_custom_amount_label">ကိုယ်တိုင် ငွေပမာဏထည့်မယ်</string>
+    <string name="topup_custom_amount_step_hint">%1$s စီ တိုးထည့်ရပါမယ်</string>
+    <string name="topup_custom_amount_not_number">မှန်ကန်သော ငွေပမာဏ ထည့်ပါ</string>
+    <string name="topup_custom_amount_below">အနည်းဆုံး %1$s</string>
+    <string name="topup_custom_amount_above">အများဆုံး %1$s</string>
+    <string name="topup_custom_amount_step">%1$s ၏ ဆတိုးပမာဏ ထည့်ရပါမယ်</string>
+
+    <string name="topup_package_info_title">ပက်ကေ့ချ် အချက်အလက်</string>
+    <string name="topup_package_info_price">ဈေးနှုန်း: %1$s</string>
+    <string name="topup_package_info_data">ဒေတာ: %1$s</string>
+    <string name="topup_package_info_validity">သက်တမ်း: %1$s</string>
+    <string name="topup_package_info_demo_note">ဒီမို ပက်ကေ့ချ်များအတွက် အများဆုံး သက်တမ်းသည် ၁ လ ဖြစ်သည်။</string>
+    <string name="topup_package_info_ok">OK</string>
+
+    <string name="topup_confirm_title">ဖုန်းငွေဖြည့် အတည်ပြုရန်</string>
+    <string name="topup_confirm_action">အတည်ပြုမယ်</string>
+    <string name="topup_confirm_balance">လက်ကျန်</string>
+    <string name="topup_confirm_low_balance">ဤဘေလ်ဖြည့်မှုအတွက် လက်ကျန်ငွေ မလုံလောက်နိုင်ပါ။</string>
+    <string name="topup_cancel">ပယ်ဖျက်မယ်</string>
+    <string name="topup_confirm_error_title">ဖုန်းငွေဖြည့် မအောင်မြင်ပါ</string>
+    <string name="topup_confirm_error_ok">OK</string>
+
+    <string name="topup_success_title">ဖုန်းငွေဖြည့်ခြင်း အောင်မြင်ပါပြီ</string>
+    <string name="topup_failed_title">ဖုန်းငွေဖြည့်ခြင်း မအောင်မြင်ပါ</string>
+    <string name="topup_failed_message">ဘေလ်ဖြည့်မှု မပြီးမြောက်နိုင်ခဲ့ပါ။ Wallet မှ ငွေမဖြတ်ပါ။ အခြားပက်ကေ့ချ်ဖြင့် ထပ်ကြိုးစားပါ။</string>
+    <string name="topup_pending_title">ဖုန်းငွေဖြည့်ခြင်း စောင့်ဆိုင်းနေသည်</string>
+    <string name="topup_success_remaining">လက်ကျန်</string>
+    <string name="topup_success_see_history">မှတ်တမ်း</string>
+    <string name="topup_success_share">မျှဝေရန်</string>
+    <string name="topup_success_share_chooser">ပြေစာ မျှဝေရန်</string>
+    <string name="topup_success_go_home">Home သို့ သွားပါ</string>
+    <string name="topup_success_saved_gallery">ပြေစာကို ဂယ်လရီတွင် သိမ်းပြီးပါပြီ</string>
+</resources>

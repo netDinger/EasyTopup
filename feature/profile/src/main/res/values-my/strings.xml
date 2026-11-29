@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">ပရိုဖိုင်</string>
+
+    <string name="profile_appearance">အသွင်အပြင်</string>
+    <string name="profile_appearance_system">စနစ်အတိုင်း</string>
+    <string name="profile_appearance_system_description">စက်၏ theme ကိုလိုက်နာမည်</string>
+    <string name="profile_appearance_light">အလင်း</string>
+    <string name="profile_appearance_dark">အမှောင်</string>
+
+    <string name="profile_language">ဘာသာစကား</string>
+    <string name="profile_language_en">English</string>
+    <string name="profile_language_my">မြန်မာ</string>
+
+    <string name="profile_account">အကောင့်</string>
+    <string name="profile_balance_label">လက်ကျန် · %1$s</string>
+    <string name="profile_signed_in_as">ဝင်ထားသောအကောင့်</string>
+    <string name="profile_phone_unknown">ဖုန်းနံပါတ် မသိပါ</string>
+    <string name="profile_logout">ထွက်မည်</string>
+    <string name="profile_logout_confirm_title">ထွက်မလား။</string>
+    <string name="profile_logout_confirm_message">ဤစက်မှ အကောင့်ထွက်မည်။ လက်ကျန်ငွေနှင့် မှတ်တမ်းများသည် ဤအကောင့်အတွက် သိမ်းထားပြီး ပြန်ဝင်လျှင် ပြန်ပေါ်မည်။</string>
+    <string name="profile_logout_confirm">ထွက်မည်</string>
+    <string name="profile_logout_cancel">ပယ်ဖျက်</string>
+
+    <string name="profile_version">ဗားရှင်း %1$s</string>
+</resources>

@@ -1,0 +1,7 @@
+sdk.dir=/path/to/Android/sdk
+
+# Optional — required for :app:assembleRelease / CI App Distribution
+# RELEASE_KEYSTORE=/absolute/or/repo-relative/path/to/easytopup-release.jks
+# RELEASE_KEYSTORE_PASSWORD=
+# RELEASE_KEY_ALIAS=easytopup
+# RELEASE_KEY_PASSWORD=

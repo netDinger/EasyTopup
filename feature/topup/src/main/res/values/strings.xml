@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topup_screen_title">Topup</string>
+    <string name="topup_back">Back</string>
+    <string name="topup_tab_topup">Topup</string>
+    <string name="topup_tab_packages">Packages</string>
+    <string name="topup_kyat_suffix">Ks</string>
+    <string name="topup_em_dash" translatable="false">—</string>
+
+    <string name="topup_home_title">Easy Topup</string>
+    <string name="topup_home_welcome">Welcome</string>
+    <string name="topup_home_user_fallback">User</string>
+    <string name="topup_home_balance_hidden">•••••• %1$s</string>
+    <string name="topup_home_hide_balance">Hide balance</string>
+    <string name="topup_home_show_balance">Show balance</string>
+    <string name="topup_home_cash_in">Cash-in</string>
+    <string name="topup_home_operators">Operators</string>
+    <string name="topup_home_cash_in_ok">OK</string>
+    <string name="topup_home_cash_in_limit">Wallet limit reached. Maximum balance is %1$s.</string>
+    <string name="topup_home_cash_in_failed">Unable to cash in. Try again.</string>
+
+    <string name="topup_offline_banner">You\'re offline. Top-up still works from the local catalog.</string>
+    <string name="topup_phone_label">Mobile number</string>
+    <string name="topup_phone_placeholder">xxxxxxxxx</string>
+    <string name="topup_phone_helper">Enter the remaining digits after 09</string>
+    <string name="topup_phone_incomplete">Keep typing…</string>
+    <string name="topup_phone_invalid">Invalid number</string>
+    <string name="topup_phone_unsupported">Unsupported operator</string>
+    <string name="topup_phone_prefix">09</string>
+    <string name="topup_clear_phone">Clear number</string>
+    <string name="topup_pick_contact">Pick from contacts</string>
+
+    <string name="topup_enter_number_hint">Enter a Myanmar number starting with 09 to see amounts and packages.</string>
+    <string name="topup_unsupported_hint">This number\'s operator is not supported.</string>
+    <string name="topup_no_denominations">No preset amounts for this operator.</string>
+    <string name="topup_no_packages">No packages for this operator.</string>
+
+    <string name="topup_catalog_error_title">Catalog unavailable</string>
+    <string name="topup_catalog_error_message">Could not load amounts and packages. Retry when ready.</string>
+    <string name="topup_retry">Retry</string>
+    <string name="topup_continue">Continue</string>
+
+    <string name="topup_custom_amount_label">Enter custom amount</string>
+    <string name="topup_custom_amount_step_hint">Must be in steps of %1$s</string>
+    <string name="topup_custom_amount_not_number">Enter a valid amount</string>
+    <string name="topup_custom_amount_below">Minimum is %1$s</string>
+    <string name="topup_custom_amount_above">Maximum is %1$s</string>
+    <string name="topup_custom_amount_step">Amount must be in steps of %1$s</string>
+
+    <string name="topup_package_info_title">Package info</string>
+    <string name="topup_package_info_price">Price: %1$s</string>
+    <string name="topup_package_info_data">Data: %1$s</string>
+    <string name="topup_package_info_validity">Validity: %1$s</string>
+    <string name="topup_package_info_demo_note">Max validity shown is 1 month for demo packages.</string>
+    <string name="topup_package_info_ok">OK</string>
+
+    <string name="topup_confirm_title">Confirm Topup</string>
+    <string name="topup_confirm_action">Confirm</string>
+    <string name="topup_confirm_balance">Balance</string>
+    <string name="topup_confirm_low_balance">Balance may be insufficient for this top-up.</string>
+    <string name="topup_cancel">Cancel</string>
+    <string name="topup_confirm_error_title">Topup failed</string>
+    <string name="topup_confirm_error_ok">OK</string>
+
+    <string name="topup_success_title">Topup Successful</string>
+    <string name="topup_failed_title">Topup Failed</string>
+    <string name="topup_failed_message">We couldn\'t complete this top-up. Your wallet was not charged. Please try again with another package.</string>
+    <string name="topup_pending_title">Topup Pending</string>
+    <string name="topup_blank_transaction_id" translatable="false">—</string>
+    <string name="topup_success_remaining">Remaining Balance</string>
+    <string name="topup_success_see_history">History</string>
+    <string name="topup_success_share">Share</string>
+    <string name="topup_success_share_chooser">Share receipt</string>
+    <string name="topup_success_go_home">Go To Home</string>
+    <string name="topup_success_saved_gallery">Receipt saved to gallery</string>
+</resources>

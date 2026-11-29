@@ -1,0 +1,795 @@
+{
+  "default_balance_mmk": 500000,
+  "isps": [
+    {
+      "code": "MPT",
+      "name": "Myanma Posts and Telecommunications",
+      "display_name": "MPT",
+      "logo_bucket": "telecom",
+      "logo_path": "mpt.jpeg",
+      "custom_amount_min_mmk": 1000,
+      "custom_amount_max_mmk": 50000,
+      "custom_amount_step_mmk": 1000,
+      "sort_order": 1,
+      "topup_plans": [
+        {
+          "id": "e45b9529-6ac6-51eb-9fd0-5dd196fb27cf",
+          "sku": "MPT-AIRTIME-1000",
+          "isp_code": "MPT",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 1000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 1
+        },
+        {
+          "id": "d75bc425-c655-5da0-a65a-f2b7ec8f06a2",
+          "sku": "MPT-AIRTIME-2000",
+          "isp_code": "MPT",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 2000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 2
+        },
+        {
+          "id": "6eb04842-4d34-5577-aad6-8126ec702f3b",
+          "sku": "MPT-AIRTIME-3000",
+          "isp_code": "MPT",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 3000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 3
+        },
+        {
+          "id": "ecff20e6-2bbd-54e5-ae89-3dcbf89a0a2c",
+          "sku": "MPT-AIRTIME-5000",
+          "isp_code": "MPT",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 5000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 4
+        },
+        {
+          "id": "ec881c20-a957-5eb7-88ae-8aac5f39999d",
+          "sku": "MPT-AIRTIME-10000",
+          "isp_code": "MPT",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 10000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 5
+        },
+        {
+          "id": "92474fd2-c806-592b-bfd7-ef4b4b64553b",
+          "sku": "MPT-AIRTIME-20000",
+          "isp_code": "MPT",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 20000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 6
+        },
+        {
+          "id": "74c5c484-4410-5e99-acd0-caf6efba8f52",
+          "sku": "MPT-AIRTIME-30000",
+          "isp_code": "MPT",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 30000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 7
+        },
+        {
+          "id": "193016f1-1205-5f6e-9eef-3342cfd51e7a",
+          "sku": "MPT-DEMO-PKG-STARTER",
+          "isp_code": "MPT",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Starter Data",
+          "price_mmk": 1500,
+          "data_allowance_mb": 1024,
+          "validity_days": 7,
+          "is_demo": true,
+          "sort_order": 1
+        },
+        {
+          "id": "e4c640a0-7c24-51e5-b29e-6e46170c0eea",
+          "sku": "MPT-DEMO-PKG-TALK",
+          "isp_code": "MPT",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Talk & Data",
+          "price_mmk": 5000,
+          "data_allowance_mb": 2048,
+          "validity_days": 15,
+          "is_demo": true,
+          "sort_order": 2
+        },
+        {
+          "id": "c6388885-1222-5f35-8270-2374efec4f9d",
+          "sku": "MPT-DEMO-PKG-MONTHLY",
+          "isp_code": "MPT",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Monthly Data",
+          "price_mmk": 15000,
+          "data_allowance_mb": 10240,
+          "validity_days": 30,
+          "is_demo": true,
+          "sort_order": 3
+        },
+        {
+          "id": "905a1a82-6fca-5804-95d2-2bdb10ec68b3",
+          "sku": "MPT-DEMO-PKG-SOCIAL",
+          "isp_code": "MPT",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Social Pack",
+          "price_mmk": 20000,
+          "data_allowance_mb": 5120,
+          "validity_days": 30,
+          "is_demo": true,
+          "sort_order": 4
+        }
+      ]
+    },
+    {
+      "code": "ATOM",
+      "name": "ATOM Myanmar",
+      "display_name": "ATOM",
+      "logo_bucket": "telecom",
+      "logo_path": "atom.jpeg",
+      "custom_amount_min_mmk": 1000,
+      "custom_amount_max_mmk": 50000,
+      "custom_amount_step_mmk": 1000,
+      "sort_order": 2,
+      "topup_plans": [
+        {
+          "id": "23dce1bf-f62f-5cd9-8dde-5f0daab1e8da",
+          "sku": "ATOM-AIRTIME-1000",
+          "isp_code": "ATOM",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 1000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 1
+        },
+        {
+          "id": "324bf5fc-4724-57d3-994a-4ef4f030af57",
+          "sku": "ATOM-AIRTIME-2000",
+          "isp_code": "ATOM",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 2000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 2
+        },
+        {
+          "id": "2971ef92-8c34-52a7-8c8b-8425d4dfd39d",
+          "sku": "ATOM-AIRTIME-3000",
+          "isp_code": "ATOM",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 3000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 3
+        },
+        {
+          "id": "702c5649-39fd-534b-b04a-fcf36b25dcae",
+          "sku": "ATOM-AIRTIME-5000",
+          "isp_code": "ATOM",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 5000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 4
+        },
+        {
+          "id": "afc1df26-41a8-5d62-a6c8-b8784caa6408",
+          "sku": "ATOM-AIRTIME-10000",
+          "isp_code": "ATOM",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 10000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 5
+        },
+        {
+          "id": "3ced8d87-4dbb-5ba9-b3f0-2803275ae21e",
+          "sku": "ATOM-AIRTIME-20000",
+          "isp_code": "ATOM",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 20000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 6
+        },
+        {
+          "id": "547add2d-519c-5270-a900-4c72142df623",
+          "sku": "ATOM-AIRTIME-30000",
+          "isp_code": "ATOM",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 30000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 7
+        },
+        {
+          "id": "5d7fe1c4-4c73-55b9-b5e6-9d01dd827c8b",
+          "sku": "ATOM-DEMO-PKG-DAILY",
+          "isp_code": "ATOM",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Daily Data",
+          "price_mmk": 800,
+          "data_allowance_mb": 512,
+          "validity_days": 1,
+          "is_demo": true,
+          "sort_order": 1
+        },
+        {
+          "id": "fde82c0c-c27e-5716-8d5c-51ec34798531",
+          "sku": "ATOM-DEMO-PKG-WEEKLY",
+          "isp_code": "ATOM",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Weekly Data",
+          "price_mmk": 2500,
+          "data_allowance_mb": 3072,
+          "validity_days": 7,
+          "is_demo": true,
+          "sort_order": 2
+        },
+        {
+          "id": "69d6d511-39bc-5cff-a93e-d0a3bfb31042",
+          "sku": "ATOM-DEMO-PKG-SOCIAL",
+          "isp_code": "ATOM",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Social Pack",
+          "price_mmk": 6000,
+          "data_allowance_mb": 4096,
+          "validity_days": 30,
+          "is_demo": true,
+          "sort_order": 3
+        },
+        {
+          "id": "84e031a5-76a8-5bf2-a808-dc271b6306f5",
+          "sku": "ATOM-DEMO-PKG-COMBO",
+          "isp_code": "ATOM",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Monthly Combo",
+          "price_mmk": 18000,
+          "data_allowance_mb": 12288,
+          "validity_days": 30,
+          "is_demo": true,
+          "sort_order": 4
+        },
+        {
+          "id": "a1b2c3d4-e5f6-5789-a012-3456789abcde",
+          "sku": "ATOM-DEMO-PKG-FAIL",
+          "isp_code": "ATOM",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Fail Package",
+          "price_mmk": 1000,
+          "data_allowance_mb": 100,
+          "validity_days": 1,
+          "is_demo": true,
+          "sort_order": 5
+        }
+      ]
+    },
+    {
+      "code": "OOREDOO",
+      "name": "U9 Myanmar",
+      "display_name": "U9",
+      "logo_bucket": "telecom",
+      "logo_path": "ooredoo.jpeg",
+      "custom_amount_min_mmk": 1000,
+      "custom_amount_max_mmk": 50000,
+      "custom_amount_step_mmk": 1000,
+      "sort_order": 3,
+      "topup_plans": [
+        {
+          "id": "357dc57e-3d92-5fc3-9696-e21a53518506",
+          "sku": "OOREDOO-AIRTIME-1000",
+          "isp_code": "OOREDOO",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 1000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 1
+        },
+        {
+          "id": "442744fc-e132-564c-862b-80ff0cfa0a9b",
+          "sku": "OOREDOO-AIRTIME-2000",
+          "isp_code": "OOREDOO",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 2000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 2
+        },
+        {
+          "id": "e63f1323-f727-546e-8dc1-29d8601e0808",
+          "sku": "OOREDOO-AIRTIME-3000",
+          "isp_code": "OOREDOO",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 3000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 3
+        },
+        {
+          "id": "2c0b3ec7-6300-566b-bfe8-84d82fa39501",
+          "sku": "OOREDOO-AIRTIME-5000",
+          "isp_code": "OOREDOO",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 5000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 4
+        },
+        {
+          "id": "efa627fe-0b45-5835-8370-f5fd62f6c85e",
+          "sku": "OOREDOO-AIRTIME-10000",
+          "isp_code": "OOREDOO",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 10000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 5
+        },
+        {
+          "id": "9c2ef40e-f18d-5de9-a280-762c56d66784",
+          "sku": "OOREDOO-AIRTIME-20000",
+          "isp_code": "OOREDOO",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 20000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 6
+        },
+        {
+          "id": "dca613f3-b044-52d6-b753-f4311d008122",
+          "sku": "OOREDOO-AIRTIME-30000",
+          "isp_code": "OOREDOO",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 30000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 7
+        },
+        {
+          "id": "3b2a93f3-2918-59c1-9aae-b2c3951dbc56",
+          "sku": "OOREDOO-DEMO-PKG-STARTER",
+          "isp_code": "OOREDOO",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Starter Data",
+          "price_mmk": 1200,
+          "data_allowance_mb": 1024,
+          "validity_days": 5,
+          "is_demo": true,
+          "sort_order": 1
+        },
+        {
+          "id": "bd4a45e3-991f-5e70-855b-43ea391fd772",
+          "sku": "OOREDOO-DEMO-PKG-VIDEO",
+          "isp_code": "OOREDOO",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Video Pack",
+          "price_mmk": 7000,
+          "data_allowance_mb": 6144,
+          "validity_days": 15,
+          "is_demo": true,
+          "sort_order": 2
+        },
+        {
+          "id": "658e7723-f3e6-595a-af9f-46cafc0731e5",
+          "sku": "OOREDOO-DEMO-PKG-TALK",
+          "isp_code": "OOREDOO",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Talk & Data",
+          "price_mmk": 9000,
+          "data_allowance_mb": 5120,
+          "validity_days": 30,
+          "is_demo": true,
+          "sort_order": 3
+        },
+        {
+          "id": "7b186eca-9b3f-5d20-a4f9-b92bea9a9561",
+          "sku": "OOREDOO-DEMO-PKG-MONTHLY",
+          "isp_code": "OOREDOO",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Monthly Data",
+          "price_mmk": 16000,
+          "data_allowance_mb": 15360,
+          "validity_days": 30,
+          "is_demo": true,
+          "sort_order": 4
+        }
+      ]
+    },
+    {
+      "code": "MYTEL",
+      "name": "Telecom International Myanmar (Mytel)",
+      "display_name": "Mytel",
+      "logo_bucket": "telecom",
+      "logo_path": "mytel.jpeg",
+      "custom_amount_min_mmk": 1000,
+      "custom_amount_max_mmk": 50000,
+      "custom_amount_step_mmk": 1000,
+      "sort_order": 4,
+      "topup_plans": [
+        {
+          "id": "58c83899-b523-5fe1-9195-7f6131348423",
+          "sku": "MYTEL-AIRTIME-1000",
+          "isp_code": "MYTEL",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 1000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 1
+        },
+        {
+          "id": "bd8065dc-be49-51f0-b85a-8cb3dd6120d4",
+          "sku": "MYTEL-AIRTIME-2000",
+          "isp_code": "MYTEL",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 2000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 2
+        },
+        {
+          "id": "89829e4b-5f8a-578e-8483-5a5fb7b3c5fc",
+          "sku": "MYTEL-AIRTIME-3000",
+          "isp_code": "MYTEL",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 3000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 3
+        },
+        {
+          "id": "4579d83f-6352-586e-83a3-8643924b535e",
+          "sku": "MYTEL-AIRTIME-5000",
+          "isp_code": "MYTEL",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 5000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 4
+        },
+        {
+          "id": "8a6c0156-be53-5b41-a88c-440761ed94bd",
+          "sku": "MYTEL-AIRTIME-10000",
+          "isp_code": "MYTEL",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 10000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 5
+        },
+        {
+          "id": "61c2a326-052c-5d7a-b784-f176e0ac796c",
+          "sku": "MYTEL-AIRTIME-20000",
+          "isp_code": "MYTEL",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 20000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 6
+        },
+        {
+          "id": "9f9e344a-2978-5307-96e1-e4a80789a966",
+          "sku": "MYTEL-AIRTIME-30000",
+          "isp_code": "MYTEL",
+          "plan_type": "DENOMINATION",
+          "name": "Airtime top-up",
+          "price_mmk": 30000,
+          "data_allowance_mb": null,
+          "validity_days": null,
+          "is_demo": true,
+          "sort_order": 7
+        },
+        {
+          "id": "84b579fc-80a9-5fa4-b9f2-ff63f46641fc",
+          "sku": "MYTEL-DEMO-PKG-DAILY",
+          "isp_code": "MYTEL",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Daily Data",
+          "price_mmk": 700,
+          "data_allowance_mb": 600,
+          "validity_days": 1,
+          "is_demo": true,
+          "sort_order": 1
+        },
+        {
+          "id": "214dd56b-5261-54fe-aa7e-b2ccb99e418d",
+          "sku": "MYTEL-DEMO-PKG-WEEKLY",
+          "isp_code": "MYTEL",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Weekly Data",
+          "price_mmk": 3000,
+          "data_allowance_mb": 4096,
+          "validity_days": 7,
+          "is_demo": true,
+          "sort_order": 2
+        },
+        {
+          "id": "ddbc5691-fe36-5414-b117-6321ae248f06",
+          "sku": "MYTEL-DEMO-PKG-SOCIAL",
+          "isp_code": "MYTEL",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Social Pack",
+          "price_mmk": 8000,
+          "data_allowance_mb": 6144,
+          "validity_days": 30,
+          "is_demo": true,
+          "sort_order": 3
+        },
+        {
+          "id": "94ed2b79-a096-546b-b2ba-40b56a7fcbef",
+          "sku": "MYTEL-DEMO-PKG-MONTHLY",
+          "isp_code": "MYTEL",
+          "plan_type": "DATA_PACKAGE",
+          "name": "Monthly Data",
+          "price_mmk": 20000,
+          "data_allowance_mb": 20480,
+          "validity_days": 30,
+          "is_demo": true,
+          "sort_order": 4
+        }
+      ]
+    }
+  ],
+  "isp_prefixes": [
+    {
+      "prefix": "0920",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0921",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0922",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0923",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0924",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0925",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "09260",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "09261",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "09262",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "09263",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "09264",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "09265",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "09266",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "09267",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "09268",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0940",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0941",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0942",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0943",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0944",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0945",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0947",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0949",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0950",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0951",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0952",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0953",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0954",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0955",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0956",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0973",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0983",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0984",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0985",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0986",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0987",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0988",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0989",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0991",
+      "isp_code": "MPT"
+    },
+    {
+      "prefix": "0975",
+      "isp_code": "ATOM"
+    },
+    {
+      "prefix": "0976",
+      "isp_code": "ATOM"
+    },
+    {
+      "prefix": "0977",
+      "isp_code": "ATOM"
+    },
+    {
+      "prefix": "0978",
+      "isp_code": "ATOM"
+    },
+    {
+      "prefix": "0979",
+      "isp_code": "ATOM"
+    },
+    {
+      "prefix": "0995",
+      "isp_code": "OOREDOO"
+    },
+    {
+      "prefix": "0996",
+      "isp_code": "OOREDOO"
+    },
+    {
+      "prefix": "0997",
+      "isp_code": "OOREDOO"
+    },
+    {
+      "prefix": "0968",
+      "isp_code": "MYTEL"
+    },
+    {
+      "prefix": "0969",
+      "isp_code": "MYTEL"
+    }
+  ]
+}

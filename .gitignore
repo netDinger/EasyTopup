@@ -1,0 +1,24 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.keystore
+*.jks
+google-services.json
+keystore/
+# Firebase / GCP service account keys (never commit)
+*-firebase-adminsdk-*.json
+*serviceAccount*.json
+easytopup-e5a36-*.json
+app/debug/
+*.log
+build-logic/.kotlin/
+/docs/

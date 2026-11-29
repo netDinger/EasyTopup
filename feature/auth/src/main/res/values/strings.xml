@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_brand_name">Easy Topup</string>
+    <string name="auth_login_title">Welcome</string>
+    <string name="auth_login_subtitle">Sign in to top up mobile numbers from your balance.</string>
+    <string name="auth_register_title">Create your account</string>
+    <string name="auth_register_subtitle">Register with your mobile number to get a demo balance.</string>
+
+    <string name="auth_username_label">Username</string>
+    <string name="auth_username_placeholder">Your name</string>
+    <string name="auth_phone_label">Mobile number</string>
+    <string name="auth_phone_placeholder">09xxxxxxxxx</string>
+    <string name="auth_password_label">Password</string>
+    <string name="auth_confirm_password_label">Confirm password</string>
+    <string name="auth_show_password">Show password</string>
+    <string name="auth_hide_password">Hide password</string>
+
+    <string name="auth_sign_in">Sign in</string>
+    <string name="auth_create_account">Create account</string>
+    <string name="auth_no_account">Don\'t have an account?</string>
+    <string name="auth_register_link">Register</string>
+    <string name="auth_have_account">Already have an account?</string>
+    <string name="auth_sign_in_link">Sign in</string>
+
+    <string name="auth_error_username_empty">Enter a username.</string>
+    <string name="auth_error_username_invalid">Use 3–24 letters, numbers, spaces, or underscore only.</string>
+    <string name="auth_error_phone_empty">Enter your mobile number.</string>
+    <string name="auth_error_phone_invalid">Enter a valid Myanmar mobile number (09xxxxxxxxx).</string>
+    <string name="auth_error_password_empty">Enter your password.</string>
+    <string name="auth_error_password_short">Use at least %1$d characters.</string>
+    <string name="auth_error_confirm_empty">Re-enter your password.</string>
+    <string name="auth_error_confirm_mismatch">Passwords do not match.</string>
+
+    <string name="auth_error_invalid_credentials">Incorrect mobile number or password.</string>
+    <string name="auth_error_phone_registered">An account with this mobile number already exists. Sign in instead.</string>
+    <string name="auth_error_weak_password">Choose a stronger password.</string>
+    <string name="auth_error_invalid_phone">This mobile number can\'t be used.</string>
+    <string name="auth_error_signup_disabled">New registrations are currently disabled.</string>
+    <string name="auth_error_rate_limited">Too many attempts. Please wait a moment and try again.</string>
+    <string name="auth_error_no_connection">You\'re offline. Check your connection and try again.</string>
+    <string name="auth_error_unknown">Something went wrong. Please try again.</string>
+    <string name="auth_error_dialog_title">Error</string>
+    <string name="auth_error_dialog_ok">OK</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_title">မှတ်တမ်း</string>
+    <string name="history_back">နောက်သို့</string>
+    <string name="history_search_label">ရှာဖွေရန်</string>
+    <string name="history_search_placeholder">ဖုန်းနံပါတ် သို့မဟုတ် အိုင်ဒီ</string>
+    <string name="history_clear_search">ရှာဖွေမှု ရှင်းရန်</string>
+    <string name="history_filter_date">ရက်စွဲ</string>
+    <string name="history_filter_status">အခြေအနေ</string>
+    <string name="history_filter_status_selected">အခြေအနေ (%1$d)</string>
+    <string name="history_filter_status_success">အောင်မြင်</string>
+    <string name="history_filter_status_pending">စောင့်ဆိုင်း</string>
+    <string name="history_filter_status_failed">မအောင်မြင်</string>
+    <string name="history_sort_newest">အသစ်ဆုံး အရင်</string>
+    <string name="history_sort_oldest">အဟောင်းဆုံး အရင်</string>
+    <string name="history_clear_filters">စစ်ထုတ်မှု ရှင်းရန်</string>
+    <string name="history_offline">အင်တာနက် မရှိပါ။ သိမ်းထားသော မှတ်တမ်းကို ပြမည်။</string>
+    <string name="history_empty_title">မှတ်တမ်း မရှိသေးပါ</string>
+    <string name="history_empty_action">ဘေလ်ဖြည့်မည်</string>
+    <string name="history_detail_title">အသေးစိတ်</string>
+    <string name="history_detail_share">မျှဝေရန်</string>
+</resources>
