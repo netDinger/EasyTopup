@@ -8,13 +8,11 @@ import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.configure
 import org.gradle.kotlin.dsl.dependencies
-import org.jetbrains.kotlin.gradle.dsl.JvmTarget
-import org.jetbrains.kotlin.gradle.dsl.KotlinAndroidProjectExtension
 
 class AndroidApplicationConventionPlugin : Plugin<Project> {
     override fun apply(target: Project) = with(target) {
+        // AGP 9+ provides built-in Kotlin — do not apply org.jetbrains.kotlin.android.
         pluginManager.apply("com.android.application")
-        pluginManager.apply("org.jetbrains.kotlin.android")
 
         val releaseSigning = optionalReleaseSigningCredentials()
 
@@ -59,10 +57,6 @@ class AndroidApplicationConventionPlugin : Plugin<Project> {
                     }
                 }
             }
-        }
-
-        extensions.configure<KotlinAndroidProjectExtension> {
-            compilerOptions.jvmTarget.set(JvmTarget.JVM_17)
         }
 
         dependencies {

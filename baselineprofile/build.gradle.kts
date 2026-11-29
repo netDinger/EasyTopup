@@ -1,7 +1,6 @@
 plugins {
     alias(libs.plugins.android.test)
     alias(libs.plugins.androidx.baselineprofile)
-    alias(libs.plugins.kotlin.android)
 }
 
 android {
@@ -13,7 +12,6 @@ android {
         targetSdk = 37
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         testInstrumentationRunnerArguments["targetAppId"] = "com.ppk.easytopup"
-        // Keep Macrobenchmarks quiet during profile generation GMD runs.
         testInstrumentationRunnerArguments["androidx.benchmark.enabledRules"] = "BaselineProfile"
     }
 
@@ -22,16 +20,10 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    kotlinOptions {
-        jvmTarget = "17"
-    }
-
     targetProjectPath = ":app"
 
     experimentalProperties["android.experimental.self-instrumenting"] = true
 
-    // Managed device is optional; profile gen needs an emulator/GMD or connected device.
-    // AGP 8.8.2 + benchmark 1.3.4 — not AGP 9.
     testOptions.managedDevices.localDevices {
         create("pixel6Api34") {
             device = "Pixel 6"
@@ -42,7 +34,6 @@ android {
 }
 
 baselineProfile {
-    // Prefer the attached USB device when generating on a real phone.
     useConnectedDevices = true
 }
 
