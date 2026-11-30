@@ -21,4 +21,7 @@ easytopup-e5a36-*.json
 app/debug/
 *.log
 build-logic/.kotlin/
-/docs/
+
+/docs/**
+!/docs/screenshots/
+!/docs/screenshots/**

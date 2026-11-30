@@ -327,3 +327,39 @@ Suggested review path: shell + navigation → local auth session → Confirm/Rev
 | **Out of scope** | Real telecom recharge, payment gateways, Supabase/remote APIs, social login, MFA, push, Play Store |
 
 This app is intentionally **local-only** so architecture, UX, and offline data flow can be reviewed without provisioning a backend.
+
+---
+
+## Application Screenshots
+
+### Home
+
+Wallet overview with welcome greeting, hide/show balance, Topup / Cash-in actions, and operator shortcuts.
+
+<p align="center">
+  <img src="docs/screenshots/home.jpeg" alt="Easy Topup home — wallet balance and operators" width="360" />
+</p>
+
+### History
+
+Searchable, filterable transaction list with operator, amount, and status on each row.
+
+<p align="center">
+  <img src="docs/screenshots/history.jpeg" alt="Easy Topup history — searchable transaction list" width="360" />
+</p>
+
+### Profile
+
+Appearance (system / light / dark), language (EN / MY), signed-in phone, and logout.
+
+<p align="center">
+  <img src="docs/screenshots/profile.jpeg" alt="Easy Topup profile — appearance, language, and account" width="360" />
+</p>
+
+### Top-up Flow
+
+Mobile number with auto-detected operator, denomination grid, custom amount, and Continue.
+
+<p align="center">
+  <img src="docs/screenshots/topup.jpeg" alt="Easy Topup top-up — number entry and denominations" width="360" />
+</p>
